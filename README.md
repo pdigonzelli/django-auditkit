@@ -1,5 +1,6 @@
 # django-auditkit
 
+[![CI](https://github.com/pdigonzelli/django-auditkit/actions/workflows/ci.yml/badge.svg)](https://github.com/pdigonzelli/django-auditkit/actions/workflows/ci.yml)
 [![PyPI version](https://badge.fury.io/py/django-auditkit.svg)](https://badge.fury.io/py/django-auditkit)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![Django 6.0+](https://img.shields.io/badge/django-6.0+-green.svg)](https://www.djangoproject.com/)
@@ -208,7 +209,9 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+**Important**: All contributions must be made via Pull Request. Direct pushes to `main` or `develop` branches are not allowed.
 
 ## Changelog
 
