@@ -93,6 +93,42 @@ Please do not report security issues publicly. Instead, email security concerns 
 
 Be respectful and constructive in all interactions. We welcome contributors of all experience levels.
 
+## Releasing to PyPI
+
+This project uses **GitHub Actions + Trusted Publisher** for automated releases.
+
+### Steps to publish a new version:
+
+```bash
+# 1. Bump version in pyproject.toml
+#    e.g. version = "0.1.0" → version = "0.1.1"
+
+# 2. Commit the version bump
+git add pyproject.toml
+git commit -m "release: v0.1.1"
+
+# 3. Create a tag matching the version
+git tag v0.1.1
+
+# 4. Push commit + tag
+git push origin main --tags
+```
+
+GitHub Actions (`.github/workflows/publish.yml`) will automatically build and publish to PyPI.
+
+### Version format
+
+Follow [semver](https://semver.org/):
+- **Patch** (0.1.0 → 0.1.1): bug fixes, no API changes
+- **Minor** (0.1.x → 0.2.0): new features, backward compatible
+- **Major** (0.x → 1.0): breaking changes
+
+### Verifying a release
+
+```bash
+curl -s https://pypi.org/pypi/django-auditkit/json | python -c "import sys,json; print(list(json.load(sys.stdin)['releases'].keys()))"
+```
+
 ## Questions?
 
 Feel free to open an issue for questions or join discussions in existing issues.
